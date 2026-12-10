@@ -1,0 +1,19 @@
+{
+  "name": "hk-money",
+  "version": "1.0.0",
+  "description": "View HK workspace reports and track assigned tasks.",
+  "mcpServers": {
+    "hk-money": {
+      "httpUrl": "https://api.hak.co.il/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "hk-gemini-cli",
+        "redirectUri": "http://127.0.0.1:8765/oauth/callback",
+        "scopes": [
+          "hk.read",
+          "hk.write"
+        ]
+      }
+    }
+  }
+}
